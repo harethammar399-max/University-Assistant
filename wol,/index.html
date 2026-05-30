@@ -1,0 +1,225 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المساعد الجامعي الذكي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0F172A',     /* أزرق داكن */
+                        secondary: '#2563EB',   /* أزرق تقني */
+                        accent: '#06B6D4',      /* سماوي */
+                        bgLight: '#F8FAFC',     /* أبيض مائل للرمادي */
+                        textDark: '#1E293B',    /* لون النص الرئيسي */
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #F8FAFC;
+            color: #1E293B;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header class="bg-primary text-white sticky top-0 z-50 border-b border-slate-800">
+        <div class="container mx-auto px-8 py-5 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-3">
+                <div class="w-3 h-3 rounded-full bg-accent animate-pulse"></div>
+                <span class="text-lg font-bold tracking-wide">المساعد الجامعي الذكي</span>
+            </a>
+
+            <nav class="hidden md:flex space-x-reverse space-x-8 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-white transition-colors">من نحن</a>
+                <a href="#services" class="hover:text-white transition-colors">الخدمات</a>
+                <a href="#features" class="hover:text-white transition-colors">المميزات</a>
+                <a href="#team" class="hover:text-white transition-colors">الفريق</a>
+                <a href="#contact" class="hover:text-white transition-colors">تواصل معنا</a>
+            </nav>
+
+            <div class="hidden md:block">
+                <a href="#contact" class="bg-secondary text-white px-5 py-2 rounded-lg text-sm font-medium hover:bg-blue-700 transition-all shadow-sm">
+                    ابدأ الآن
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-gradient text-white py-28 px-8 relative">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight tracking-tight">
+                المساعد الجامعي الذكي
+            </h1>
+            <p class="text-base md:text-lg text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed">
+                رفيقك الأكاديمي الذكي الذي يساعدك في الوصول إلى المعلومات الجامعية بسرعة وسهولة، ويوفر إجابات فورية حول المواد الدراسية، الجداول، التعليمات، والأنشطة الجامعية.
+            </p>
+            <div>
+                <a href="#services" class="bg-accent text-primary px-8 py-3.5 rounded-xl font-bold text-md hover:bg-cyan-400 transition-all shadow-md inline-block">
+                    استكشف النظام الرقمي
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 px-8 container mx-auto max-w-4xl border-b border-slate-200">
+        <div class="text-center">
+            <h2 class="text-xs font-bold text-secondary uppercase tracking-widest mb-3">لمحة عن المشروع</h2>
+            <h3 class="text-2xl font-bold text-primary mb-6">من نحن</h3>
+            <p class="text-md md:text-lg text-slate-600 leading-relaxed max-w-3xl mx-auto">
+                تم تطوير المساعد الجامعي الذكي لمساعدة طلبة الجامعة في الحصول على المعلومات الأكاديمية والإدارية بسهولة باستخدام تقنيات الذكاء الاصطناعي الحديثة.
+            </p>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 px-8 container mx-auto max-w-5xl border-b border-slate-200">
+        <div class="text-center mb-16">
+            <h2 class="text-xs font-bold text-secondary uppercase tracking-widest mb-3">الخدمات الأساسية</h2>
+            <h3 class="text-2xl font-bold text-primary">ماذا يقدم؟</h3>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="text-xl mb-4">📚</div>
+                    <h4 class="font-bold text-primary mb-2">معلومات عن المواد الدراسية</h4>
+                    <p class="text-sm text-slate-500 leading-relaxed">الوصول السريع للمناهج وتفاصيل المقررات الخاصة بك.</p>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="text-xl mb-4">🗓️</div>
+                    <h4 class="font-bold text-primary mb-2">المساعدة في الجداول والمحاضرات</h4>
+                    <p class="text-sm text-slate-500 leading-relaxed">تنظيم الأوقات ومعرفة القاعات والتغيرات الجداول اليومية.</p>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="text-xl mb-4">🎓</div>
+                    <h4 class="font-bold text-primary mb-2">الإجابة عن الاستفسارات الأكاديمية</h4>
+                    <p class="text-sm text-slate-500 leading-relaxed">ردود فورية على الأسئلة الإدارية واللوائح التعليمية.</p>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="text-xl mb-4">📢</div>
+                    <h4 class="font-bold text-primary mb-2">آخر الإعلانات والأخبار الجامعية</h4>
+                    <p class="text-sm text-slate-500 leading-relaxed">متابعة لحظية لكل التبليغات والأنشطة الرسمية داخل الكلية.</p>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm flex flex-col justify-between md:col-span-2 lg:col-span-1">
+                <div>
+                    <div class="text-xl mb-4">🤖</div>
+                    <h4 class="font-bold text-primary mb-2">دعم ذكي على مدار الساعة</h4>
+                    <p class="text-sm text-slate-500 leading-relaxed">نظام معتمد يستقبل استفسارات الطلبة ليلاً ونهاراً.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-24 px-8 container mx-auto max-w-4xl border-b border-slate-200">
+        <div class="text-center mb-12">
+            <h2 class="text-xs font-bold text-secondary uppercase tracking-widest mb-3">نقاط القوة</h2>
+            <h3 class="text-2xl font-bold text-primary">لماذا تختار المساعد الجامعي الذكي؟</h3>
+        </div>
+
+        <div class="space-y-4">
+            <div class="bg-white p-5 rounded-xl border border-slate-100 flex items-center gap-4">
+                <span class="w-2 h-2 rounded-full bg-accent"></span>
+                <p class="text-md text-slate-700 font-medium">سرعة في الوصول للمعلومة.</p>
+            </div>
+            <div class="bg-white p-5 rounded-xl border border-slate-100 flex items-center gap-4">
+                <span class="w-2 h-2 rounded-full bg-accent"></span>
+                <p class="text-md text-slate-700 font-medium">واجهة سهلة الاستخدام.</p>
+            </div>
+            <div class="bg-white p-5 rounded-xl border border-slate-100 flex items-center gap-4">
+                <span class="w-2 h-2 rounded-full bg-accent"></span>
+                <p class="text-md text-slate-700 font-medium">متوفر في أي وقت.</p>
+            </div>
+            <div class="bg-white p-5 rounded-xl border border-slate-100 flex items-center gap-4">
+                <span class="w-2 h-2 rounded-full bg-accent"></span>
+                <p class="text-md text-slate-700 font-medium">يعتمد على تقنيات الذكاء الاصطناعي الحديثة.</p>
+            </div>
+            <div class="bg-white p-5 rounded-xl border border-slate-100 flex items-center gap-4">
+                <span class="w-2 h-2 rounded-full bg-accent"></span>
+                <p class="text-md text-slate-700 font-medium">مصمم خصيصًا لخدمة الطلبة.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-primary text-white py-16 px-8">
+        <div class="container mx-auto max-w-4xl grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+            <div>
+                <div class="text-4xl font-light text-accent mb-2">+1000</div>
+                <div class="text-xs uppercase tracking-widest text-slate-400">استفسار تمت الإجابة عنه</div>
+            </div>
+            <div class="border-y md:border-y-0 md:border-x border-slate-800 py-6 md:py-0">
+                <div class="text-4xl font-light text-accent mb-2">24/7</div>
+                <div class="text-xs uppercase tracking-widest text-slate-400">دعم مستمر</div>
+            </div>
+            <div>
+                <div class="text-4xl font-light text-accent mb-2">+500</div>
+                <div class="text-xs uppercase tracking-widest text-slate-400">طالب يستخدم النظام</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="py-24 bg-slate-50 px-8 border-b border-slate-200">
+        <div class="container mx-auto max-w-3xl text-center">
+            <h2 class="text-xs font-bold text-secondary uppercase tracking-widest mb-3"></h2>
+            <h3 class="text-2xl font-bold text-primary mb-6">فريق العمل</h3>
+            <p class="text-md text-slate-600 leading-relaxed">
+                تم تطوير هذا المشروع بواسطة فريق من طلبة <span class="font-bold text-primary">قسم الذكاء الاصطناعي في كلية علوم الحاسوب والرياضيات</span>، بهدف توظيف الذكاء الاصطناعي لخدمة المجتمع الأكاديمي.
+            </p>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-8 container mx-auto max-w-4xl">
+        <div class="text-center mb-12">
+            <h2 class="text-xs font-bold text-secondary uppercase tracking-widest mb-3">قنوات الاتصال</h2>
+            <h3 class="text-2xl font-bold text-primary mb-3">تواصل معنا</h3>
+            <p class="text-sm text-slate-500">هل لديك استفسار أو اقتراح؟ راسلنا وسنعمل على مساعدتك في أقرب وقت.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+            <a href="mailto:FutureAITeam@gmail.com" class="p-6 rounded-xl border border-slate-200 bg-white block hover:border-secondary transition-colors">
+                <div class="text-xs text-slate-400 mb-1">📧 البريد الإلكتروني الأكاديمي</div>
+                <div class="text-md font-bold text-primary select-all">FutureAITeam@gmail.com</div>
+            </a>
+
+            <div class="p-6 rounded-xl border border-slate-200 bg-white">
+                <div class="text-xs text-slate-400 mb-1">📱 وسائل التواصل الاجتماعي</div>
+                <div class="text-md font-bold text-primary">@ftr.ai_26</div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-primary text-slate-500 py-8 text-center text-xs border-t border-slate-800 px-8">
+        <p>© 2026 المساعد الجامعي الذكي. جميع الحقوق محفوظة لطلبة قسم الذكاء الاصطناعي في كلية علوم الحاسوب والرياضيات.</p>
+    </footer>
+
+</body>
+</html>
